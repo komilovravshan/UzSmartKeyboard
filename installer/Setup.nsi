@@ -85,10 +85,10 @@ Section "UzSmartKeyboard"
     SetRegView 64
     SetShellVarContext current
     SetOutPath "$INSTDIR"
-    File /oname=UzSmartKeyboard.exe "app/UzSmartKeyboard.exe"
+    File /oname=UzSmartKeyboard.exe "app\UzSmartKeyboard.exe"
     File "Uz.ico"
     SetOutPath "$INSTDIR\runtime"
-    File /r "app/runtime/*"
+    File /r "app\runtime\*"
     SetOutPath "$INSTDIR"
     File "UzSmartKeyboard-Source.zip"
     WriteUninstaller "$INSTDIR\Uninstall.exe"
