@@ -1,0 +1,45 @@
+UzSmartKeyboard R8.0-dev • 1-bosqiç • manba kodi
+
+Bu sinov nusxasidir. Windows örnatgiçi va tayyor EXE yaratilmagan.
+R7.4 ning asl arxivini saqlaŋ. README.md da avvalgi versiyalar tarixi berilgan.
+
+Sinov uçun R7.4-Full arxividan build/app/runtime papkasidagi *.db, *.idx,
+*.gz va uz3.klm fayllarini loyiha içidagi öşa manzilga köçiriŋ.
+Windows’da Python arxitekturasiga mos usk_ken.dll ham kerak.
+Linux sinovida shu loyiha native/live.cc va KenLM manbalaridan vaqtinça
+usk_ken.so kutubxonasi tayyorlandi. Bu kutubxona arxivga kirmaydi.
+Joriy manba src papkasida. Eski runtime dagi Python fayllarini işlatmaŋ.
+
+Asosiy tekşiruvlar loyiha papkasidan alohida işga tuşiriladi.
+python -B tests/r8_core.py
+python -B tests/r8_health.py
+python -B tests/r8_space.py
+python -B tests/selection_test.py
+python -B tests/stress74.py
+
+Bajarilgan sinovlar natijalari test-results papkasida.
+KenLM 3 yuklandi. KenLM 5, gibrid va yangi öqitiş bu talqinda yöq.
+Söz sinovlari çiroqlar, çiroğim, telefonim, ekranlarimiz kabi ayrim
+egalik va köplik şakllarini qamraydi. Bu qoidalar umumiy aniqlik bahosi emas.
+KenLM 3 ba’zi noaniq sözlarda, jumladan ochdi da, tanlovni qoidalarga qoldiradi.
+
+Word endi 500 tadan tahlilni nazorat qiladi, keyingi qismda kontekst saqlanadi.
+Tahrirlar yozilişidan oldin töplanadi, matn va koordinatalar tekşiriladi.
+Butun tanlov xotirada turadi. 5 million pozitsiya çegarasi saqlangan.
+Katta hujjatda avval nusxada sinaŋ. Tahrir örtada uzilsa, matnni tekşiriŋ.
+PowerPoint boshqa oynani qaytarsa, faol panel orqali ikkinçi ulaniş sinaladi.
+Oyna aynan mos kelmasa yozilmaydi. Bu jonli yozişni kafolatlamaydi.
+
+Sozlamalar → Yöriqnoma → Diagnostikani saqlaş (JSON).
+Hisobotda yozilgan matn va oyna nomlari yoq. Hisoblagiçlar va har bir
+bosqiçning oxirgi 512 tagaça vaqt namunasidan hisoblangan p95 va maksimum bor.
+language — til tahlili. send_input — yuboriş API vaqti, ekrandagi natija emas.
+field_check — maydon tekşiruvi. unlock_to_bind — tiklaşdan hook qayta
+ulanişigaça vaqt. Bu birinçi söz albatta yozildi degani emas.
+bind_timeout — ikki soniyada javob olinmadi. Kutilayotgan sörov takrorlanmaydi.
+
+Haqiqiy Windows, PowerPoint, Word COM, WhatsApp, HEMIS, uyqu va Win+L,
+2 GB RAM va 200 MB örnatgiç çegarasi tasdiqlanmagan.
+Stress sinovi 20 tanlangan sözni beshta ilova taqlidida takrorlaydi.
+U til aniqligini, ekran keçikişini va real Windows muvaffaqiyatini ölçamaydi.
+Tungi rejim, KenLM 5 va barcha ilovalar uçun yaŋi adapterlar keyingi işlar.

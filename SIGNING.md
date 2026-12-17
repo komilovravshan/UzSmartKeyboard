@@ -1,10 +1,7 @@
-# Release and signing checklist
+# Release checks for R8.0-dev
 
-This project has no approved signing provider yet. No automatic signing or publishing occurs. An unsigned binary can be blocked by Smart App Control. Leave security protections enabled.
+The distributed installer and launcher are unsigned. Their version fields identify the application. They do not establish a verified Windows publisher. Smart App Control may block the release. Keep Windows protections enabled.
 
-1. Review the code, dictionary licenses and Actions workflow. Protect the main branch and require review of future workflow changes.
-2. Confirm the Windows build succeeds and download its artifact. Compare the installer with the included SHA-256 using Get-FileHash. A checksum checks integrity only.
-3. Test the beta in a dedicated Windows test environment. Check ON and OFF, word replacement, paste, focus changes, password exclusion, coding exclusions, tray, restart and uninstallation. Record OS, application versions and failures. Never test with real secrets.
-4. If suitable, create a prerelease from the tested commit, label the installer unsigned and attach the matching checksum. Document known limitations. Do not claim Windows compatibility beyond test results.
-5. Read https://signpath.org/terms and apply at https://signpath.org/apply.html using the public repository, release and privacy policy. Disclose AI-assisted development, the keyboard and mouse hooks, clipboard and per-user startup option. Approval is discretionary.
-6. After approval, configure the provider's official GitHub integration with the assigned project and signing policy. Restrict signing to reviewed releases and trusted maintainers. Never store private keys or tokens in source control. Verify signatures for the launcher and installer before publishing any signed release. Update attribution only once signing has actually occurred.
+Before sharing a signed production build, test clean install, upgrade, uninstallation, the desktop shortcut and restarting Windows on each advertised platform. Check both layout choices, fast typing, clipboard restoration, focused-field changes and the excluded fields with synthetic content. Test the Windows versions, browsers and Office versions independently.
+
+Any public release using a signing provider needs a legitimate publisher approval and signing workflow. Review the build and its dependencies before signing any output. Sign the launcher and uninstaller before assembling the final installer, sign the installer, verify all signatures on Windows, then regenerate the checksums. Do not publish a signing-provider attribution before approval.

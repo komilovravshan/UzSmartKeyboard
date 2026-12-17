@@ -1,17 +1,11 @@
-# UzSmartKeyboard privacy policy
+# UzSmartKeyboard R8.0-dev privacy
 
-UzSmartKeyboard runs locally. It has no telemetry, account, remote commands or network upload feature. The developer build retrieves dependencies separately.
+All app conversion runs locally. No telemetry, online conversion or disk-based typing history. The foreground keyboard hook processes the current word and up to three preceding words (including normalized versions of the last two) in memory when enabled in a supported field. A mouse hook resets context on clicks. In chat and web apps the program checks the accessible label of a button under the pointer while a word is pending. For a recognized Send button the pending edit can precede the same click. No labels are stored on disk. The app checks foreground program identity, window title, control identifiers, password and elevation flags. Detection depends on the host. Switch OFF before typing passwords, payment data or confidential information.
 
-## While running
+The user shortcut requests selected Office text or cells. Classic Edit controls may supply the prefix up to the selection end in memory to locate the selected substring. Only selected text is targeted for editing. Office applications can retain their own undo history and synchronize documents. Optional file conversion writes a temporary file and a user-selected copy locally.
 
-Windows delivers keyboard and mouse events to the app. OFF pauses conversion. Exit fully closes the app and removes its hooks. While enabled, the app checks foreground process names, window titles, control types, class names, automation identifiers and password flags to limit where conversion occurs. It does not request the text of the focused control.
+Real-time paste can temporarily place converted fragments on the Windows clipboard. The app checks for unsupported rich formats, attempts to restore plain text, and avoids overwriting subsequent clipboard updates. Windows clipboard history, sync or other programs may retain fragments. Tez mode avoids clipboard paste.
 
-Current word fragments, pending replacements and the most recent undo operation are processed in memory. The optional last-word display can show converted text. The app does not write a typing history to disk. Password detection depends on what each application reports. Use OFF before entering passwords, payment information or confidential text.
+Preferences and the personal dictionary are stored in HKCU\Software\UzSmartKeyboard. Optional startup uses HKCU\Software\Microsoft\Windows\CurrentVersion\Run. Uninstall removes these settings, app files and shortcuts. Exported dictionaries, documents, clipboard histories and other user files remain.
 
-## Clipboard and preferences
-
-For clipboard paste the app temporarily reads existing plain text, places a replacement on the clipboard and attempts to restore the previous text unless another app changed it. Windows clipboard history, cloud sync and third-party clipboard utilities may retain content. Restoration may fail if the clipboard is busy. Choose Unicode mode to avoid clipboard paste.
-
-User preferences and explicitly added custom dictionary entries are stored under HKCU\Software\UzSmartKeyboard. Optional automatic launch uses the UzSmartKeyboard value under HKCU\Software\Microsoft\Windows\CurrentVersion\Run. Installation creates Desktop and Start Menu shortcuts. Uninstall removes these preferences, shortcuts and installed program files. External clipboard histories remain outside the app's control.
-
-Report issues without private text or account credentials. Use synthetic examples.
+The optional TSF profile registers a Windows text service. In Auto mode, if enabled and active, the keyboard sends a pending word and its replacement locally to the focused editor thread. The editor verifies its text range. No network communication or history file is used. Disable the profile from General settings before uninstalling. In-memory counters indicate the number of scoring calls and skipped changes.
