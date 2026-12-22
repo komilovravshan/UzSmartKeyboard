@@ -1,6 +1,6 @@
 <p align="center"><b>English</b>　·　<a href="README.md">Özbekça</a></p>
 
-<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional Beta — Ş Ç Ö Ğ Ŋ">
+<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional — Ş Ç Ö Ğ Ŋ">
 
 <p align="center"><strong>Type “Shoshilinch xabar” and press Space to get “Şoşilinç xabar”.</strong></p>
 <p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Setup-R8.1.2-AutostartFix-x64.exe"><strong>Download for Windows · 177.9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix">Release notes</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip">R8.1.2 source code</a></p>
@@ -10,7 +10,7 @@
 UzSmartKeyboard converts Uzbek letter combinations to **ş, ç, ö, ğ, ŋ** in supported Windows text fields. Conversion runs locally. The installer includes Python, the dictionaries and the language model. No API key or internet connection is required.
 
 > [!IMPORTANT]
-> **R8.1.2 AutostartFix is an unsigned beta.** Keep Windows protections enabled. Live Windows and Office testing is incomplete. Try document conversion on a copy first.
+> **R8.1.2 AutostartFix is an unsigned release.** Keep Windows protections enabled. The maintainer has tested this release on Windows; compatibility across Windows and Office versions should be checked separately. Try document conversion on a copy first.
 
 ## First run
 
