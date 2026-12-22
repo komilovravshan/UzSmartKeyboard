@@ -1,14 +1,23 @@
 <p align="center"><a href="README.en.md">English</a>　·　<b>Özbekça</b></p>
 
-<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard R8.0 Professional Beta — Ş Ç Ö Ğ Ŋ">
+<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional Beta — Ş Ç Ö Ğ Ŋ">
+
+<h2 align="center">R8.1.2 · AutostartFix</h2>
 
 <p align="center"><strong>Odatdagidek yoziŋ. Probelni bosgaç, «Shoshilinch xabar» → «Şoşilinç xabar».</strong></p>
-<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Setup-R8.0-dev.exe"><strong>Windows uçun yuklab oliş · 188,9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.0-dev">Reliz</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Source-R8.0-dev.zip">R8 manba kodi</a></p>
+<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Setup-R8.1.2-AutostartFix-x64.exe"><strong>Windows uçun yuklab oliş · 177,9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix">Reliz</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip">R8.1.2 manba kodi</a></p>
 
 UzSmartKeyboard Windows’da özbekça yozayotganingizda harf birikmalarini **ş, ç, ö, ğ, ŋ** ga ögiradi. Internet, API kaliti va alohida Python örnatiş talab qilinmaydi. Yozayotgan matniŋiz qurilmada qayta işlanadi.
 
 > [!IMPORTANT]
-> **R8.0-dev — sinov versiyasi.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Haqiqiy Windows va Office muhitlarida barqarorlik hali töliq tekşirilmagan. Muhim hujjatlarni avval nusxada sinaŋ.
+> **R8.1.2 AutostartFix — sinov versiyasi.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Haqiqiy Windows va Office muhitlarida barqarorlik hali töliq tekşirilmagan. Muhim hujjatlarni avval nusxada sinaŋ.
+
+## R8.1.2 da nima yaŋilandi?
+
+- Windows bilan avtomatik işga tuşiş va ON/OFF holati qayta işlandi.
+- Oyna oçilmasdan almaştirişni boşlaş, Win+L dan qaytiş va UI Automation tiklanişi yaxşilandi.
+- 31 ta avtomatik test ötdi; haqiqiy Windows sinovlari hali tugamagan.
+- Diagnostika: `%LOCALAPPDATA%\UzSmartKeyboard\startup-status.json`.
 
 ## Birinçi sinov
 
@@ -97,15 +106,15 @@ Win + L yoki uyqudan keyin ON körinsa ham almaştiriş işlamasa, OFF/ON qiliş
 
 ## Dasturçilar uçun
 
-R8 niŋ aynan şu yiğilmasiga tegişli [manba ZIP](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Source-R8.0-dev.zip) va [sinov qöllanmasi](R8-START.txt) dan foydalaniŋ. Repozitoriy ildizidagi eski kod papkalari va avtomatik yiğiş skripti avvalgi versiyaga tegişli. Yirik bazalar va til modeli örnatgiçga kiritilgan.
+R8.1.2 niŋ aynan şu yiğilmasiga tegişli [manba ZIP](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip) va [reliz va sinov qöllanmasi](https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix) dan foydalaniŋ. Repozitoriy ildizidagi eski kod papkalari va avtomatik yiğiş skripti avvalgi versiyaga tegişli. Yirik bazalar va til modeli örnatgiçga kiritilgan.
 
 - **Python va Tkinter** — interfeys, sozlamalar va matnni tahlil qiliş.
 - **SQLite va KenLM 3** — luğat, indekslar va kontekst bahosi.
 - **Windows API, UI Automation, Office COM** — faol maydonni tekşiriş va tahrirlaş.
-- **C++ va NSIS** — mahalliy komponentlar va Windows örnatgiçi.
+- **C/C++** — mahalliy komponentlar; R8.1.2 x64 örnatgiçi va launcher C tilida yiğilgan.
 
 Sinovlarda beshta ilova taqlidida 20 xil söz 100 000 marta qayta işlandi. Bu natija haqiqiy Windows aniqligi yoki 99% kafolatini bermaydi.
 
-[Özgarişlar](CHANGELOG.md) · [Maxfiylik](PRIVACY.md) · [SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/SHA256SUMS.txt) · [GPL-3.0](LICENSE)
+[Özgarişlar](CHANGELOG.md) · [Maxfiylik](PRIVACY.md) · [SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/SHA256SUMS.txt) · [GPL-3.0](LICENSE)
 
 © Komilov Ravshan
