@@ -1,19 +1,21 @@
 <p align="center"><b>English</b>　·　<a href="README.md">Özbekça</a></p>
 
-<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard R8.0 Professional Beta — Ş Ç Ö Ğ Ŋ">
+<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional Beta — Ş Ç Ö Ğ Ŋ">
 
 <p align="center"><strong>Type “Shoshilinch xabar” and press Space to get “Şoşilinç xabar”.</strong></p>
-<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Setup-R8.0-dev.exe"><strong>Download for Windows · 188.9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.0-dev">Release notes</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Source-R8.0-dev.zip">R8 source code</a></p>
+<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Setup-R8.1.2-AutostartFix-x64.exe"><strong>Download for Windows · 177.9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix">Release notes</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip">R8.1.2 source code</a></p>
+
+## R8.1.2 · AutostartFix
 
 UzSmartKeyboard converts Uzbek letter combinations to **ş, ç, ö, ğ, ŋ** in supported Windows text fields. Conversion runs locally. The installer includes Python, the dictionaries and the language model. No API key or internet connection is required.
 
 > [!IMPORTANT]
-> **R8.0-dev is an unsigned beta.** Keep Windows protections enabled. Live Windows and Office testing is incomplete. Try document conversion on a copy first.
+> **R8.1.2 AutostartFix is an unsigned beta.** Keep Windows protections enabled. Live Windows and Office testing is incomplete. Try document conversion on a copy first.
 
 ## First run
 
 1. If an earlier version is running, right-click **Ö** in the system tray and choose **Dasturdan çiqiş** to exit.
-2. Run the installer. You can choose whether the app starts when you sign in.
+2. Run the installer. You can choose whether the app starts when you sign in. This build includes revised automatic startup and activation recovery; verify these on your actual Windows installation.
 3. With the switch **ON**, type `shoshilinch` in Notepad and press Space. Expect **şoşilinç**.
 
 | Input | Expected output | What it tests |
@@ -97,15 +99,15 @@ If conversion stops after locking or sleep while the switch still shows ON, open
 
 ## For developers
 
-Use the [R8 source ZIP](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/UzSmartKeyboard-Source-R8.0-dev.zip) and [test guide in Uzbek](R8-START.txt). The root source directories and build workflow belong to an earlier version. The installer contains the large databases and language model.
+Use the [R8.1.2 source ZIP](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip) and [test guide in Uzbek](R8-START.txt). The root source directories and build workflow belong to an earlier version. The installer contains the large databases and language model.
 
 - **Python and Tkinter** handle the interface, preferences and text processing.
 - **SQLite and KenLM 3** provide dictionary lookups and context scoring.
 - **Windows API, UI Automation and Office COM** handle field detection and editing.
-- **C++ and NSIS** provide native components and installer packaging.
+- **C/C++** provide native components; the R8.1.2 x64 installer and launcher are built in C.
 
 The stress test replayed 20 distinct words 100,000 times across five simulated applications. It does not measure accuracy in live Windows applications.
 
-[Changes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.0-dev/SHA256SUMS.txt) · [GPL-3.0](LICENSE)
+[Changes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/SHA256SUMS.txt) · [GPL-3.0](LICENSE)
 
 © Komilov Ravshan
