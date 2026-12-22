@@ -1,6 +1,6 @@
 <p align="center"><a href="README.en.md">English</a>　·　<b>Özbekça</b></p>
 
-<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional Beta — Ş Ç Ö Ğ Ŋ">
+<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional — Ş Ç Ö Ğ Ŋ">
 
 <h2 align="center">R8.1.2 · AutostartFix</h2>
 
@@ -10,13 +10,13 @@
 UzSmartKeyboard Windows’da özbekça yozayotganingizda harf birikmalarini **ş, ç, ö, ğ, ŋ** ga ögiradi. Internet, API kaliti va alohida Python örnatiş talab qilinmaydi. Yozayotgan matniŋiz qurilmada qayta işlanadi.
 
 > [!IMPORTANT]
-> **R8.1.2 AutostartFix — sinov versiyasi.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Haqiqiy Windows va Office muhitlarida barqarorlik hali töliq tekşirilmagan. Muhim hujjatlarni avval nusxada sinaŋ.
+> **R8.1.2 AutostartFix — söŋgi reliz.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Muallif bu talqinni Windows’da sinab kördi; turli Windows va Office versiyalaridagi moslikni alohida tekşiriş tavsiya etiladi. Muhim hujjatlarni avval nusxada sinaŋ.
 
 ## R8.1.2 da nima yaŋilandi?
 
 - Windows bilan avtomatik işga tuşiş va ON/OFF holati qayta işlandi.
 - Oyna oçilmasdan almaştirişni boşlaş, Win+L dan qaytiş va UI Automation tiklanişi yaxşilandi.
-- 31 ta avtomatik test ötdi; haqiqiy Windows sinovlari hali tugamagan.
+- 31 ta avtomatik test ötdi; muallif Windows’da ham sinab kördi.
 - Diagnostika: `%LOCALAPPDATA%\UzSmartKeyboard\startup-status.json`.
 
 ## Birinçi sinov
