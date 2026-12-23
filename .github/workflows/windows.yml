@@ -16,6 +16,17 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        id: legacy32
+        with:
+          python-version: '3.8.10'
+          architecture: x86
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        id: legacy64
+        with:
+          python-version: '3.8.10'
+          architecture: x64
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        id: modern
         with:
           python-version: '3.12.10'
           architecture: x64
@@ -25,10 +36,19 @@ jobs:
           if (!(Test-Path 'C:\Program Files (x86)\NSIS\makensis.exe')) {
             choco install nsis --version=3.11 -y --no-progress
           }
+      - name: Install test dependencies
+        run: python -m pip install python-docx==1.2.0 pefile==2024.8.26
       - name: Test, build database and create installer
-        run: python -B -X utf8 build.py
+        shell: pwsh
+        run: |
+          $env:USK_TK_LEGACY32 = Split-Path '${{ steps.legacy32.outputs.python-path }}'
+          $env:USK_TK_LEGACY64 = Split-Path '${{ steps.legacy64.outputs.python-path }}'
+          $env:USK_TK_MODERN = Split-Path '${{ steps.modern.outputs.python-path }}'
+          python -B -X utf8 build.py
+      - name: Verify packaged installer and source
+        run: python -B -X utf8 tests/verify_package.py
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: UzSmartKeyboard-unsigned-x64
+          name: UzSmartKeyboard-R7.7-unsigned
           path: dist/*
           if-no-files-found: error
