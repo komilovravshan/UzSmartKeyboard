@@ -70,7 +70,9 @@ def inspect(app,kind,label,protected=0,editable=True,slide='text',focused=1):
             args[-1]._obj.value=value
             return 0
         return invoke
-    with patch.object(k,'method',method),patch.object(k,'GetClassNameW',return_value=1,create=True),patch.object(k,'foreground_program',return_value=app),patch.object(c,'WinDLL',return_value=Mock(),create=True),patch.object(selection,'slide_state',return_value=slide):
+    api=Mock()
+    api.GetAncestor.return_value=None
+    with patch.object(c,'windll',create=True,new=Mock()),patch.object(k,'method',method),patch.object(k,'GetClassNameW',return_value=1,create=True),patch.object(k,'foreground_program',return_value=app),patch.object(c,'WinDLL',return_value=api,create=True),patch.object(selection,'slide_state',return_value=slide):
         result=obj.inspect()
     return result,obj
 for app,kind,label in [('chrome.exe',50003,'search'),('chrome.exe',50025,'contenteditable'),('whatsapp.exe',50033,'message')]:
