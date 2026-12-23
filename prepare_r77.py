@@ -54,6 +54,8 @@ def prepare():
         main, pairs = json.load(f)
     print("Verified roots.gz", len(main), len(pairs), flush=True)
     shutil.copyfile(roots, RUNTIME / roots.name)
+    for name in ("weights7.gz", "ken3.gz"):
+        shutil.copy2(ROOT / "data" / name, RUNTIME / name)
     names = ["build/app/runtime/" + name for name in ("restore99.db", "uz3.klm", "variants3.gz")]
     names += [f"build/{arch}/{dll}.dll" for arch in ("i686", "x86_64") for dll in ("usk_ken", "usk_tsf")]
     with zipfile.ZipFile(archive_path()) as z:
