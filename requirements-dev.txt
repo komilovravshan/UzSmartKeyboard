@@ -1,0 +1,7 @@
+-r requirements.txt
+# Optional document tests and installer verification
+python-docx
+pefile
+# Optional corpus tools and alternate dictionary index
+duckdb
+marisa-trie

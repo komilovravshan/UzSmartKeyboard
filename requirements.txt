@@ -1,0 +1,5 @@
+# UzSmartKeyboard R7.7 - Windows source, CPython 3.12 x64 with Tcl/Tk.
+# The included installer is self-contained and needs no pip install.
+pywin32==308 ; sys_platform == "win32"
+# SQLite, Tkinter, ctypes and winreg are part of the Windows Python distribution.
+# Native KenLM and TSF DLLs are supplied with the full archive, not from PyPI.
