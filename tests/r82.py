@@ -65,7 +65,13 @@ class Provider:
     def inspect(self):
         if self.reason=='ready':return self.checked_target,self.last_app
     def close(self):pass
-kb=k.Keyboard(e,start_threads=False);kb.active=True
+def test_keyboard():
+    # No native() or desktop access in this offline replay. Secure desktops
+    # are exercised separately by session_window_retry.py.
+    with patch.object(k, 'input_desktop_active', return_value=True):
+        return k.Keyboard(e, start_threads=False)
+
+kb=test_keyboard();kb.active=True
 with patch.object(k,'Inspector',Provider):
     t=threading.Thread(target=kb.monitor,daemon=True);t.start()
     try:
@@ -76,7 +82,7 @@ with patch.object(k,'Inspector',Provider):
         kb.stop.set();kb.refresh.set();t.join(1)
 assert not t.is_alive()
 # An expired monitor may not publish a late Office result after lock.
-kb=k.Keyboard(e,start_threads=False);kb.active=True
+kb=test_keyboard();kb.active=True
 class Stale(Provider):
     last_app='powerpnt.exe'
     def inspect(self):
@@ -101,7 +107,7 @@ assert not failures,failures
 print(len(cases),'reference word pairs passed')
 
 # One retired UIA provider must not suppress repair of a terminated successor.
-kb=k.Keyboard(e,start_threads=False);kb.active=True;kb._threads_started=True
+kb=test_keyboard();kb.active=True;kb._threads_started=True
 kb.threads[1]=Mock(is_alive=lambda:True)
 kb.threads[2]=Mock(ident=123,is_alive=lambda:False)
 retired=kb.retired=Mock(is_alive=lambda:True)
