@@ -1,10 +1,26 @@
 # UzSmartKeyboard · R7.7 Professional
 
-Windows’da özbekça matn teriş uçun oflayn yordamçi. Masalan, `shoshilinch` → **şoşilinç**, `o‘quvchi` → **öquvçi**, `yangi` → **yaŋi**.
+Windows’da özbekça matn teriş uçun oflayn yordamçi. `shoshilinch` → **şoşilinç** · `o‘quvchi` → **öquvçi** · `yangi` → **yaŋi**
 
-**[R7.7 manba kodini yuklab oliş · ZIP, 11 MB](https://github.com/komilovravshan/UzSmartKeyboard/raw/refs/heads/main/UzSmartKeyboard-R7.7-Source.zip)** · [GPL-3.0](LICENSE)
+**[Windows uçun R7.7 ni yuklab oliş · EXE](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R7.7/UzSmartKeyboard-Setup-R7.7.exe)**　·　[Reliz](https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R7.7)　·　[SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R7.7/SHA256SUMS.txt)　·　[GPL-3.0](LICENSE)
 
-R7.7 R8.1.2 AutostartFix asosida işlab çiqilgan. R7.7 kodi arxiv içida. Repozitoriy ildizidagi `src/` va yiğiş skriptlari avvalgi talqinga tegişli.
+| Fayl | Tarkibi |
+|---|---|
+| [Örnatgiç · 181,62 MiB](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R7.7/UzSmartKeyboard-Setup-R7.7.exe) | 32 va 64 bitli komponentlar. Python alohida kerak emas. |
+| [Töliq paket · 330,80 MiB](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R7.7/UzSmartKeyboard-R7.7-Full.zip) | Kod, SQLite bazalari, KenLM 3, DLL, resurslar va örnatgiç. Avval `START-R7.7.txt` ni öqiŋ. |
+| [Manba kodi · 10,47 MiB](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R7.7/UzSmartKeyboard-R7.7-Source.zip) | Python, C/C++, testlar, dizayn, luğat manbalari va talablar. Yirik bazalar va tayyor model kirmaydi. |
+
+> Windows 10/11 x64 asosiy sinov muhiti. Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Maxfiy ma’lumot kiritişdan avval OFF ni bosiŋ.
+
+## Tez boşlaş
+
+1. Avvalgi nusxa işlayotgan bölsa, tizim patnisidagi Ö belgisidan dasturdan çiqiŋ.
+2. R7.7 ni örnatiŋ. ON holatida Bloknotda `shahar choy yangi` deb yoziŋ va boş joy bosiŋ.
+3. **Şahar çoy yaŋi** natijasini tekşiriŋ. Birinçi harf sozlamaga boğliq.
+
+**Ctrl + Alt + K** — yoqiş yoki pauza. **Ctrl + Alt + S** — sozlamalar. **Ctrl + Alt + R** — mos muharrirda belgilangan matnni ögiriş. Muhim hujjatlarda avval nusxada sinaŋ.
+
+R7.7 R8.1.2 AutostartFix asosida tayyorlangan. [Python modullari](src), [testlar](tests), [luğat manbalari](data) va [örnatiş skriptlari](installer) repozitoriyda. Dizayn va native manbalar töliq saqlangan nusxa uçun yuqoridagi manba ZIP’ini tanlaŋ. GitHub avtomatik yaratgan Source code arxivlari tarkibi farq qiladi.
 
 ## R7.7 da nimalar özgardi?
 
@@ -13,12 +29,10 @@ R7.7 R8.1.2 AutostartFix asosida işlab çiqilgan. R7.7 kodi arxiv içida. Repoz
 - **Luğat.** Apostrof variantlari birxillaştirildi. Oddiy rejimda GitHub, shell va cache kabi atamalar saqlanadi. KenLM 3 noaniq variantlarni baholaydi.
 - **Moslik.** TSF javobi noaniq bölsa, ikki marta almaştirişni oldini oliş uçun zaxira usuli işga tuşmaydi. Bunday vaziyatda söz özgarmay qolişi mumkin.
 
-Arxivda Python va C/C++ kodi, testlar, interfeys resurslari, luğat manbalari va `requirements.txt` bor. Yirik SQLite bazalari, tayyor KenLM modeli, DLL va EXE alohida tarqatiladi. Manba ZIP’i mustaqil işga tuşmaydi. R7.7 niŋ Windows va Office’dagi barqarorligi töliq tasdiqlanmagan.
+Windows va Office’da uzoq muddatli barqarorlik sinovlari yakunlanmagan. [GitHub Actions](https://github.com/komilovravshan/UzSmartKeyboard/actions) orqali avtomatik yiğiş holatini tekşiriŋ.
 
-**ZIP SHA-256**  
-`6071be81a9e731359a259ffdea2b3db8833f13527bda2b06ece63da85bcf2726`
-
----
+<details>
+<summary>Arxiv · R8.1.2 AutostartFix yöriqnomasi va eski reliz</summary>
 
 ## Avvalgi R8.1.2 talqini · Windows x64
 
@@ -137,3 +151,8 @@ Sinovlarda beshta ilova taqlidida 20 xil söz 100 000 marta qayta işlandi. Bu n
 [Özgarişlar](CHANGELOG.md) · [Maxfiylik](PRIVACY.md) · [SHA-256](https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/SHA256SUMS.txt) · [GPL-3.0](LICENSE)
 
 © Komilov Ravshan
+
+
+</details>
+
+© Komilov Ravshan · [Litsenziya](LICENSE)
