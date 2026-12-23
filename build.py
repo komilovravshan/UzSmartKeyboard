@@ -146,7 +146,7 @@ def package():
         for p in sorted(ROOT.rglob('*')):
             rel=p.relative_to(ROOT)
             if p.is_file() and (rel.parts[0] in ('src','installer','tests','data','assets','.github','native') or str(rel) in
-                ('R77.md','R81-STATUS.md','R812-AUTOSTART-STATUS.md','README.md','SOURCES.md','PRIVACY.md','SIGNING.md','LICENSE','build.py','build_exe.py','dictionary.py','mesh.py','Uz.ico','Pause.ico','Manrope-OFL.txt') or rel.match('Manrope-*.ttf')) and '__pycache__' not in rel.parts:
+                ('R77.md','R81-STATUS.md','R812-AUTOSTART-STATUS.md','README.md','SOURCES.md','PRIVACY.md','SIGNING.md','LICENSE','build.py','build_exe.py','prepare_r77.py','roots.gz','requirements.txt','requirements-dev.txt','dictionary.py','mesh.py','Uz.ico','Pause.ico','Manrope-OFL.txt') or rel.match('Manrope-*.ttf')) and '__pycache__' not in rel.parts:
                 z.write(p,rel)
     for file in [APP/'Launcher.nsi',BUILD/'Setup.nsi']:
         prefix='/' if sys.platform=='win32' else '-'
@@ -160,6 +160,8 @@ def package():
     print(sums)
 
 if __name__=='__main__':
+    from prepare_r77 import prepare
+    prepare()
     if '--skip-tests' in sys.argv:
         if not DB.is_file():build_db()
         bake_indexes()
