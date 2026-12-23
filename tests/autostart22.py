@@ -45,7 +45,8 @@ class Registry:
 
 reg=Registry()
 with tempfile.TemporaryDirectory(prefix='usk logon ') as folder:
-    path=Path(folder);app=path/'runtime';app.mkdir();launcher=path/'UzSmartKeyboard.exe';launcher.touch()
+    # Windows TEMP may be a short path (RUNNER~1). Match the resolved launcher.
+    path=Path(folder).resolve();app=path/'runtime';app.mkdir();launcher=path/'UzSmartKeyboard.exe';launcher.touch()
     assert startup.read_enabled(reg) is True
     with reg.CreateKey(1,startup.PREFS) as key:reg.SetValueEx(key,'Enabled',0,reg.REG_DWORD,0)
     assert startup.read_enabled(reg) is False
