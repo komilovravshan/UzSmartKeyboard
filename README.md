@@ -1,16 +1,35 @@
-<p align="center"><a href="README.en.md">English</a>　·　<b>Özbekça</b></p>
+# UzSmartKeyboard · R7.7 Professional
 
-<img src="uzsmart-r8.svg" width="100%" alt="UzSmartKeyboard Professional — Ş Ç Ö Ğ Ŋ">
+Windows’da özbekça matn teriş uçun oflayn yordamçi. Masalan, `shoshilinch` → **şoşilinç**, `o‘quvchi` → **öquvçi**, `yangi` → **yaŋi**.
 
-<h2 align="center">R8.1.2 · AutostartFix</h2>
+**[R7.7 manba kodini yuklab oliş · ZIP, 11 MB](https://github.com/komilovravshan/UzSmartKeyboard/raw/refs/heads/main/UzSmartKeyboard-R7.7-Source.zip)** · [GPL-3.0](LICENSE)
 
-<p align="center"><strong>Odatdagidek yoziŋ. Probelni bosgaç, «Shoshilinch xabar» → «Şoşilinç xabar».</strong></p>
-<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Setup-R8.1.2-AutostartFix-x64.exe"><strong>Windows uçun yuklab oliş · 177,9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix">Reliz</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip">R8.1.2 manba kodi</a></p>
+R7.7 R8.1.2 AutostartFix asosida işlab çiqilgan. R7.7 kodi arxiv içida. Repozitoriy ildizidagi `src/` va yiğiş skriptlari avvalgi talqinga tegişli.
+
+## R7.7 da nimalar özgardi?
+
+- **Fon rejimi.** Dastur matn maydonini aniqlay olmasa, tekşiruvçi oqimni qayta işga tuşiradi. Oddiy tanaffus qayta ulanişga sabab bölmaydi. OFF holati saqlanadi.
+- **Matn tahriri.** Ikki probel orasida vaqt çegarasi yöq. Nuqta, qavs va qöştirnoqdan keyingi boş harf qoidalari yaŋilandi.
+- **Luğat.** Apostrof variantlari birxillaştirildi. Oddiy rejimda GitHub, shell va cache kabi atamalar saqlanadi. KenLM 3 noaniq variantlarni baholaydi.
+- **Moslik.** TSF javobi noaniq bölsa, ikki marta almaştirişni oldini oliş uçun zaxira usuli işga tuşmaydi. Bunday vaziyatda söz özgarmay qolişi mumkin.
+
+Arxivda Python va C/C++ kodi, testlar, interfeys resurslari, luğat manbalari va `requirements.txt` bor. Yirik SQLite bazalari, tayyor KenLM modeli, DLL va EXE alohida tarqatiladi. Manba ZIP’i mustaqil işga tuşmaydi. R7.7 niŋ Windows va Office’dagi barqarorligi töliq tasdiqlanmagan.
+
+**ZIP SHA-256**  
+`6071be81a9e731359a259ffdea2b3db8833f13527bda2b06ece63da85bcf2726`
+
+---
+
+## Avvalgi R8.1.2 talqini · Windows x64
+
+Quyidagi örnatgiç, sinov natijalari va yöriqnoma R8.1.2 ga tegişli.
+
+<p align="center"><a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Setup-R8.1.2-AutostartFix-x64.exe"><strong>R8.1.2 ni yuklab oliş · 177,9 MB</strong></a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/tag/R8.1.2-AutostartFix">Reliz</a>　|　<a href="https://github.com/komilovravshan/UzSmartKeyboard/releases/download/R8.1.2-AutostartFix/UzSmartKeyboard-Source-R8.1.2-AutostartFix.zip">R8.1.2 manba kodi</a></p>
 
 UzSmartKeyboard Windows’da özbekça yozayotganingizda harf birikmalarini **ş, ç, ö, ğ, ŋ** ga ögiradi. Internet, API kaliti va alohida Python örnatiş talab qilinmaydi. Yozayotgan matniŋiz qurilmada qayta işlanadi.
 
 > [!IMPORTANT]
-> **R8.1.2 AutostartFix — söŋgi reliz.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Muallif bu talqinni Windows’da sinab kördi; turli Windows va Office versiyalaridagi moslikni alohida tekşiriş tavsiya etiladi. Muhim hujjatlarni avval nusxada sinaŋ.
+> **R8.1.2 AutostartFix.** Örnatgiç raqamli imzolanmagan. Windows himoyasini öçirmaŋ. Muallif bu talqinni Windows’da sinab kördi; turli Windows va Office versiyalaridagi moslikni alohida tekşiriş tavsiya etiladi. Muhim hujjatlarni avval nusxada sinaŋ.
 
 ## R8.1.2 da nima yaŋilandi?
 
